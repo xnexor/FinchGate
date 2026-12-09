@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Raised the exec timeout cap from 300 seconds to 86400 seconds (24 hours) for long-running continuous tasks.
+
 ## 1.0.1
 
 - First FinchGate release: personal edition of the connector, renamed and rebranded.
